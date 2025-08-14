@@ -1,0 +1,14 @@
+[project]
+name = "exercises"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beanie>=2.0.0",
+    "motor>=3.7.1",
+    "mypy>=1.17.1",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.10.1",
+    "ruff>=0.12.8",
+]
